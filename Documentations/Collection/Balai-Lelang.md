@@ -1,0 +1,89 @@
+* [Change Log](#change-log)
+  * [Workflow](#workflow)
+    + [Workflow Business Process](#workflow-business-process)
+    + [Workflow System](#workflow-system)
+      + [Flow Process](#flow-process)
+      + [Sequence Diagram](#sequence-diagram)
+    + [Workflow RabbitMQ](#workflow-rabbitmq)
+  * [Database](#database)
+    + [List Table Setting](#list-table-setting)
+    + [Store Procedure](#store-procedure)
+  * [API](#api)
+  * [Scheduler](#scheduler)
+  * [Others Information](#others-information)
+    + [List Dependency Project](#list-dependency-project)
+    + [List Network](#list-dependency-project)
+    + [FAQ](#faq)
+
+
+# Change log
+|No CR   | Title CR | Tanggal Perubahan|Summary   | Link Board 
+|---|---|---|---|---|
+|202010CR020|Setting Layer Zoning Centro & Impact Report|11 January 2021|Penambahan layering|https://gitlab.com/bfi/it-dev/core-api/insurance-api/-/issues/306|
+
+
+
+# Workflow
+## Workflow Business Process
+![Operating_model](uploads/1c41ca7cd90ed6dd59fe18e2cc075014/Operating_model.png)
+[<b>Editable</b>](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Operating%20model.drawio#R5Vrfd6I4FP5rfOweSQT1cay2s%2Be0PXu2Z2emj5FEyDQSJoRR9q%2FfIEGEUKVVgZl9UXLzg%2FDd7958CQzg7Xp7L1DoP3JM2AAM8XYA5wMAJs5E%2FaaGJDNYtgMyiyco1rbC8Ez%2FJdo41NaYYhKVGkrOmaRh2ejyICCuLNmQEHxTbrbirHzXEHnEMDy7iJnWrxRLXz8XGBf2z4R6fn5ny5lmNWuUN9ZPEvkI882BCS4G8FZwLrOr9faWsBS8HJes390btfuJCRLIJh2c%2B2Xy9d71n%2FA%2FS2eYeAChLzf5MD8Ri%2FUT69nKJIdA8DjAJB1lOICzjU8leQ6Rm9ZulNOVzZdrpkqWulxRxm4542LXF65WK%2BC6yh5JwV%2FJQQ12lo7tqBo9ASIk2b75aNYeMMU0wtdEikQ10ay6GWmMN4WLLGuojf6Bf4CjjUjzwtsPVkCnLjR670FyeBpJghW3dJEL6XOPB4gtCuusjHXR5oHzUCP8nUiZ6EBBseRl%2FLN7pjc6jqWaF4%2BFS448UR5uSHhEHmk3qveNIAxJ%2BrM8j4vDbvL3WU1YmtAzplIGOU3gc%2BioO0BNBc1OUENOUMPNybWo6RgYvaiU%2BmuTc9SQnHaX5JwYwD%2FxLnBX6Irkm%2B6%2FK7ykhT%2FsvDjfHlbOE13qwF%2FjM%2F216%2FpJCJQcNAg5DWR0MPJfqaEI2GrEWuPKUlppD8HR9uoim0HBnP2jfJxMI5NMZKMMfxOPqtUVRVQVZoih9J8pvAJvAO%2FM1dzn62UctZIIrenJTDhpMxFalgHH%2FyP67IbRN%2B0yW9oGwf8MwljuKP4jJpGskn1ZJvtZuvUSy34lK8CG6%2F7VJKnViQLtAd3HvwLdxwbdF5jK3e1ztvec4NbI7prhNYtiJwrrguSdNiSvBbtkr9WbTUUP8k1jl527G%2FmQurWdDtTq1KBHRZoqWGOM%2FPSfMBLtqjBl6DVCAXpFQdfa1Qb90q65mugquIp4eimFU31wrXgg9aBKhVz2WAq2tLp%2FKNjG8PjWMQ%2FGqwZfDtFB9D2SIA48L1bWh30A1gde1zLDGfdMR8MGh%2BQtxOI1Y6rpBhF0KzqObRGjmPVQM1fJbNW9qmhXM5unkounuUnoFg%2FMp1WF0vWJeR7gBxjdMf7mads%2Bo%2BI0fQ4NTlbbVaBWwMkypuW3ZQEPSOXVmjYhRj2llOauApoo%2Byx1A3UR%2B6Qr1hRj9pYTy7GwSy96UtV0M7rUi5Gyn%2Bve28E6VTW6mqPNYOhoG3PF7A6aKibgdJndYV828x%2FdUfbBhVl2b1v1TiblwLZbELnAFLkD4DCpHZGimn9N4vyI068sZlZxqa689P8LpfotSshFjX5Id6HZoGqS2bhZR1NZNN2cXiGxTkaVBbRGM7e7WzWV2u%2BWVJ22IvK8Bc48p9tT%2FYQsiXwUppeYu%2FF6h88pZi8zfz0sj%2BN%2FnlasCmpYcwhd9%2BnP%2BP1cV8Xi%2B6wsbxVfucHFfw%3D%3D)
+
+## Workflow System
+### Flow Process
+
+
+### Sequence Diagram : Menu Balai Lelang
+![Balai_Lelang-registrasi_balai_lelang](uploads/54ad1e9b76324d9e5aee22a112353522/Balai_Lelang-registrasi_balai_lelang.png)
+
+
+[<b>Editable</b>](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Balai%20Lelang.drawio#R%3Cmxfile%3E%3Cdiagram%20id%3D%22v1wXtMjQvnspkBGGkE_J%22%20name%3D%22registrasi%20balai%20lelang%22%3E7V1bd5u4Fv41XuucB3chIW6PcS5t57SrOfU505l5yZKNYpNgoIATZ379CHOXhO1gySFJpw8DAraw9v72XWSkn682H2McLb%2BGLvFHUHM3I%2F1iBCFwDED%2Fl408FSPI0fORRey5xVg9MPX%2BJsWgVoyuPZckrRvTMPRTL2oPzsMgIPO0NYbjOHxs33Yb%2Bu1ZI7wg3MB0jn1%2B9Ifnpst81Da0evwT8RbLcmagFVdWuLy5GEiW2A0fG0P65Ug%2Fj8MwzY9Wm3PiZ6tXrkv%2B3FXH1erFYhKkhzzgG1pw%2F%2FXybweefbu6jx9%2Bm4V3YyOn8oD9dfGDR%2FoZHbiYFC%2BdPpUrQd8%2Fyg7XK%2F%2BLd0t8L6Bnk4jE3oqkJKZX%2FGL4uh6bPC69lEwjPM8efaRCQseW6cqnZ4AeUralmD4SV%2Be%2Bj6PEm21n1ehITObrOPEeyHeS5NKRjYbrNJvpvOJ6Nnjr%2Bf556Ifx9oX1C3QJrgw6zq9UsXgPJE7JpjFUrNxHEtL3j5%2FoLcVVwyy4WMjx2ClIPNZCUbF%2B2RAIp5QUXAjioqJd84oeFOwSsy5ZhsaD9jCZu5%2FI%2BCz9U%2F%2FfzX%2FGJUKavGN51ljpKPSCdPsOxmRkXDCsC%2BN0GS7CAPtN5jELemlm%2F4QLulO4Dl5lZLQW2dYEa8wvsWVJWGLhDzA70PFtdpdJHdS%2BkmA9giZeZWIdzJKoWpxfwGFAUQFHxNSTAscaOm7M5y5yP9zYUMIKB%2F%2Fd%2FP%2FHmaXdTqKZtVyatx8ftDHqwA2VujSmgkoX6RdIGvzTEQMS23lpkDgDAslOGesLEqEeUmRc8N3mE7yf%2FXYXRPDuG772J8a9ACQxSddxsGuds1%2FrUef0zPcWAR2bhWkarugFErhnmbebrXZE6KWJi5MlcYvn6OXCtbafvcJJuI7nZL%2BZJ27Lk%2Bb5EBMfpxRqbR9dsKzFo9eZUDUsid4GCdQZzuQvWjzVdIQZQsYeOimOFyTl6GyZXP2c%2FnwH9ithvGqGQhN9aGPS6M3SPXTksfRx81fi%2Flh9Pl89pfrN9c9v%2BPvDGHAc5XjZ4NPcx0nizdumqtOK5K8ugVsNRWcIFF05dixKWYt0KAv1A3lGVxE%2FNW4rTE%2B3lEGTYXlOQaoAQE4ApgTH8%2BW%2F%2Fs0LAuXTFzwjfpv%2FuAD2nPJ%2Fax5ZxK88181oUJeFeiq4dmF428vL0k6pZS1olUwpJhk18xUiyzrWPug6cFoQBFKkSUctomOGQHh7mxAliOYjv%2B9iHc3r31rlAsiq40MAvxfI9aprWunUNL0YUw6STc1h1DPqC217HyVJWDeAJpqm670Q2nV7W1Pwiu5UosiHq1%2B8JPWCRZV%2F0L6Tn2uSpNujBb0Y48QbQdOngjWZ0VjLXGRHVMdgOqx9oXKRPf3ykqxAanWnzVOzp8wCYzcdWdbJ0BhomDuEUJq%2F8krUG3IEcbA09dZmMOd%2FHKzdnD2EJIkK6phnj7pSr6AAr6HOXJcOTNfzOUmSEwhVM0Y9yklu2taSuAotxZQT9L6mlVVTHCF5eko4z4sLXwk2JbHXYGIqs20iSrf4%2BY7YHkLSpAUK51Fq1HQ%2BCPvdI49bpygK45QXi8FEYpUQywjFNKS3PYojQ7ETeLjvAMOsl8DWXg6FsKkZjMPIUpLlblimaBqlELZ4CCdRHdJsA5iu6GUwYLakgZliGYA2F8ZHgrkko7efUIht%2FT1gm0Fk31DCBGw0eGhx4tnotoFwHrXw5kteTXjnyL6eXA0Z3KU4%2FwJ3thp8lfjc98j2ZejB%2FH5Upag%2BB9E6T1Ala5%2FNVGl7UlON5oCrGK%2FI%2Fso%2FW6w3Lu0LlD1WKASAMjGodAESF56fXcgfMzVKXVBltqBAE3FWvE%2BZWcgjm3euOnjUbmOqUou577ybX5oItQq4pre55qjhmgkP5BpwJHBNXCR%2B%2B1YTGJAxdqUZfX4Gbh8lSVYTlM3L7Wm63ovGvTtuP9rGCgWH96BLkF%2B6Hn23qxzHgg6sFzGyO4Vfho01UDsVcayNlWpUhb%2Bed5iT6CNJp9f76zbP0wOHJk2bHQhHNQCdRq8g2NbmvTsSkMUQ0hT54kxuFbCN%2FHsKAUByaC6USn6jAHUQqMPg%2Bfc4GGUbK%2BLVlncd2uUEvUyyawFH5%2FjZqjdgewn7Zvk5Qopb1gR98G%2FPG2GWmHXt%2Bjc7cKRkZdmR%2BJU73RFWnzkn0Bt8bbCMBAuN8Qr8ka5%2B%2FB7%2BCEConXgZvDvCd6u%2BPewjm027gd7o30tKWl%2BjI5xHKZqF%2BZ5tdDHFdPmHC%2BFSimWEFBoTUgwewoKdgi%2FXcX4o9KV3L8Lencls6Y4lpHrDAJ8MymP5zgabV%2BhsixpvpDvgUJYDzhHqEIGTopxPHOxsD5WfdK%2FStKCdphXtnitTu52S1T99Oz40fYvYgF5e%2BpavdPHG8dV7TVxXN4A9NSzfIM6SkuY1acJ5lHpNgE%2Be5NtDeJkYjMNUSbCUliTWZTo2C6uwB1%2B8Gu8gAyIAIexZkBFsHWFJSetS0oTzqMUzn9RIomu88IJFXt4eUo%2FSbnmWgW5AzStjgI8TSPV4hnxElG2qGTXTUfv8I%2BlONtl46R8ZZz%2FA4uzP7ZlpouL8YlMwfnvy1DhpbKzfjvVXNnWca0EmjynJLbfb0oJMQOdy6v%2F66RzWRUcm0wYzABcd8pHc2zMjTLSMHFuaEWFJqTIixTxqC%2FWQk4VpdEFS7PlNIzKYdrjdAi3FS3TKbfyvxS2E76C5ld18guy%2BXTo227nOkZIV5AHxK6vFMx%2Fk5WgeMnyldbOKgrxXFuNBPmfz4lnywfQyMBbSkLVfkSOkOJcO%2BdDtxZmsvhTCKl6j%2BCZKj1KIuZuQava9h2o0CxEL9GQWl9DhSCnKqpbzqDW4fDF64EVoKK0Kvc26aPZx8naCVtZ3sLGTL4MYDpQGWJaUKsAW8ygFrM5nPzq%2FEDEYzMrdmm2V%2FHwtTrFgU%2F2bQzDr1JioZwqSd7Q4UtK%2BBSN%2BZbX45bMd%2Be6wz%2FRQ2w5Qhpg%2F19kX7SeOY9Un%2FMeo1kl0kz99Uzcl3PD35Vmwm%2Bl6tcJFYX6giqJEihTjjrR2d9%2FwSyo6n%2F9485EVn9KyzN7lC3M3IcWRlX7AB5%2FfmqK3QNWse7yqFxCTtle%2F67WVqnvEO%2B91lTtT3NnXdQbdt1%2FJtBTfDZhMlXvwfb%2BId7iHr5Lr%2BjMy2ttngRwtYGrsbmHT7lmi1Jn9wByh09acn6ZPj5fm4ncd%2F7FZ3E%2BcH1fBX4INwaeVAYbhAqF4ERlgPz1uIb2vDOwhNAAZ6OwMbrS4yO4B1p7bAyzQ0oeLyhiwf6CpNF8N18K2Bb6F06MJmJ7Wf7crZ1L958%2F0y38A%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22OLxrkfIyHDo9DtYp7aN-%22%20name%3D%22Page-2%22%3E7Vxbe9o4EP01PCaf78BjIEn36ybdfKHtbvsmbAHaCMu1RSD76zu%2BYkv4AtiEZJMXbCEPluacmaORnZ4%2BXm4%2B%2Bchb3DMH056mOJueft3TNFVVBvARtrzELYapxA1znzhJp23DhPyHk8a024o4OCh05IxRTrxio81cF9u80IZ8n62L3WaMFn%2FVQ3MsNUxsROXWv4nDF3HrIB1F2P4HJvMFzwacfLNEaeekIVggh61zTfpNTx%2F7jPH4aLkZYxpOXjovvz5%2F%2Bk4t78mmd%2Fd%2F%2FjT1%2FpeNfxEbu93nkmwIPnZ5u6a12PQzoqtkvr4F2E%2FGy1%2FSSYShe%2BHhaknvyAxT4sLZCG6IE5t4KLor%2BO7K5swPv8A%2BWWIOhvRrmvR%2F2LaN1gvC8cRDdmhzDbiDtgVfUjhT4RCgwBFc4mfnlCIvINPodhRo8bG98gPyjB9xECMubH3G4f0gekXJ3IU2zkLDAfwOcedfw5Nr3YIWtuLhHY0zxIUXzwilY0bD%2B4cR6%2FEftCcTBKbxRkBUjTvUDCNALsxg8P4LXJda0RNYpbxKTtdbkKbAW%2BTw2beSRpTwYp5Z3voeDhL37wEFS4KCBAPsOlchJeGMeRimeAQtt4SmjoOzJACoWtGlsSnsSFytmcPkHjjy57iqn757rnOTqaYT52OKOECnGGl2zGZi7oERuMWt34puGwruCNjKt3FyTZ6Nopl%2BtZ14xJKdyLPZAA93dr%2BE94pNif0En%2FfYXfU0i8Kkj6bwhTUPjx7xrxUOwmE84jkJuI8CIvcaIYqgWbmDmXbnMooABXdoCnmmABGUsNYGRERRQqTzkjhOaAPYD6RH22jghbMUzZs56pnXVaRNskxy8Ta21wLRqiTzhXKpDAaDgkfV4%2BCWdmGzWYA7wUB6Mx%2BM34vxutoS5SVDHXM%2BdW856Zd7kF55jyzXqnM20BycWKT5hdEOyKxi8LCKBjqMAh95%2F5AoYLQVBSRDJVEAHIBect0SOpTfr7b7d7bwiS22C6YyXWGhZajF3WngRahQiOuteLSe85dyyEGukwtL0xXnzIWDCUa%2BvXgnoaZeUQz7w2Ko0c5dUuhyivkIJvXBxNRaCiaSoY4lha4fKik85pcqCrl%2FqjGUh9Ht%2B6B%2FzJRKpaGZ%2Brnz3TA%2F%2BH4A3y2jJb5LhjrmuyGLRf4%2B%2BBgjuZKPplbU6Oefjo3SMk8ivyRZFssxGFISnxtLs%2B8Er%2F8vSJCF2TnVev799mPOP6Of4683o09fjMFf38mXCzlPf8TpBnG6requZKi9OL3T3UYzWbaD3hnzn4HQ0SUx4R22dilDjnzFjACCwNvOLOuMN3a4i%2FjGokE5cZrJtHMMBuV8KqDjyqPkKRLhgs9KNv5eZ3%2Bvyb6dZd3CX4f7drpYCJL37bIt5NNs3KkNFt252ZdZk3cnkH%2FB5sxFNO%2FQwyezmj%2FD4lyq6q7JlOfS7GwqZWrcYxdEEqFPyN0R%2B2K5lBaz%2FNxqttwBYnybMtBQyzjDphl4ShnE6bAJhvVPAvXo5EdyUpJ0a5NpipYjPacWY55utZJ%2FzRI87Jt%2Fhb31i9OV01U59R6LhUSNOShYYEcSY4MjBJh%2BnADLKWJVKyZBrR08CDVsdSD4sURGSXaGRtGOGItLcLVvzV1QfenP7Cy5nzLhq2dZpjmdrBfCCuDhsLBi9IeXZrWpjgswqlyAgQT1QpZemJ4UB3Ek5CFxiS%2BmsGlSdKVxiVW%2FguOJt63LRkVZ%2Bp42edX6Uo8%2BKLr5WE2f4tA8WRqSKz95nMRrNlnNcNbTxtlizsn1VQAFrvuCmsWNfKQo5K22wkaDpGVUehlylpLmrO4jjnpoIUGsSEiG2tottnb%2FzqunLq1B5epMFzcD4XEfvdniprN1oiZL08LiZkc1qLi%2BOdclTYqRVpc0eieBIAPBkSsa0UyHBGygHVtf0OAN4RlE4DhCyOXQLAdJPI%2BtgeToRZFyqauqKCL6rUBKKkDtuyg6AWgGEmjGKLpMjjET7wHNiTt%2FxMGK8khulqnNc5Ua9TtG2cPB3WsN49DNZd0QDIlltpa0hmbtvuFX1xpyfryG9RTgMprAQMLjmyuOj8c3ZqfFcbP%2BpZYTF8fl7DXhzA8XNA8%2Bs7GzCo%2Fful%2BHw9vb4bBDv%2FbF0PDqflWHkmO%2FBbIrT54ymsoRsxWVEaaWvliL37WJ0laqEd%2BF6B%2BYayzxXQjRUEu5xhR%2FRzuTXJNWq0oXYx4Ooh2nmvJd4QHKycqGPCUnqrdZphvWQt%2Fqt%2FTyRfGCDr0uR61mIavTQvxeMeskBfva55oba1qrxlDXD0jX0ZyS8M2qSla%2Fyxetqsm962nLdkrwqnV5siK80eAFy1erXVYLPkMReDPYpfh6suDrSu8ZWjWRap%2FMKH2gNb9Zpgi7YRXeet2Sp9GOmwXl2B%2B0wjEp6A4OVYnCYxxpWekE1N1v2%2BFsq5774eTw9cixiDGLpVLLbFbTLF8ONAcEnG7%2Fh0vcffufcPSb3w%3D%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
+
+## Workflow RabbitMQ
+Attach File jpg and draw.io
+
+
+# Database
+## List Table Setting
+|Table Name|Function Desc|
+|-----|---|
+|tblRegistrasiLelang|Tabel registrasi badan lelang|
+|datatblMasterReport|Tabel master report|
+
+## Store Procedure
+|SP Name|Function Desc|
+|-----|---|
+|spPagingResultLelang|Result balai lelang|
+|SPRegistrasiBalaiLelang|Registrasi Badan Lelang|
+|SPregistrasibalailelang|Memanggil list registtrasi balai lelang|
+|SPgetsplelang|Sp get lelang|
+|SPregistrasilelangPBF|Sp untuk memanggil registrasi lelang PBF|
+|SPpagingresultlelang|Sp Paging Result lelang|
+|SPdetailresultlelangPBF|Sp Detail result lelang PBF|
+|usp_Report_Registrasi_Lelang_Summary|Memanggil report registrasi lelang summary|
+
+# API
+|Modul|Method|Endpoint Swagger|API Blueprint|Desc|
+|-----|-|-|-|----------|
+||||||
+
+# Scheduler
+|Type   |Time   |Description|Content|
+|------|-----|----|----|
+|||||
+
+# Others Information
+## List Dependency Project
+|Project|Description|Content|Link Document|
+|---|---|---|---|
+|||||
+
+
+## List Network
+|Port|Description|Content|
+|---|---|---|
+||||
+
+## FAQ
+|Issue/Pertanyaan|Jawaban|
+|-|-|
+|List Aspx dan Path Menu|AIS - Process - Collection - Balai Lelang - Menu Request Registrasi Balai Lelang<br> RequestRegistrasiBalaiLelang.aspx<br/>RequestRegistrasiBalaiLelang.aspx.cs<br><br/>AIS - Process - Collection - Balai Lelang - Menu Input Result Registrasi Balai Lelang<br>InputResultBalaiLelang.aspx.cs<br>InputResultBalaiLelang.aspx<br><br>AIS - Report - Collection - Menu Report Registrasi Balai Lelang PBF<br/> RequestRegistrasiBalaiLelang.aspx.cs<br> RequestRegistrasiBalaiLelang.aspx <br/>|

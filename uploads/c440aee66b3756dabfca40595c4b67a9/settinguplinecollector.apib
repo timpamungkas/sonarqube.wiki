@@ -1,0 +1,55 @@
+FORMAT: 1A
+HOST: https://polls.apiblueprint.org/
+
+# Setting upline Collector
+
+## Setting upline Collector [/collection_api/api/v1/collector/group]
+### Setting upline Collector Success [POST]
++ Request (application/json)
+    + Attributes (ResponsesettinguplinedownlinecollectorSuccess)
+
++ Response 200 (application/json)
+
+        OK
+        
+    + Attributes(ResponseSettingUplineDownlineCollectorSuccess)
+
+#Data Structure
+## RequestfunctionidAuth (object) - functionid Request
+### Properties
++ `function_id` : `REMTR31-90` (string, required)
+
+## ResponsesettinguplinedownlinecollectorSuccess (object) - functionid Success
+### Properties
++ `header` (errorsObj)
++ `data`  (RequestfunctionidAuth)
+
+## errorsObj (object) - settinguplinedownlinecollector Info Response
+### Properties
++ `error` (array[], required)
+
+## ResponseSettingUplineDownlineCollectorSuccess (object) - Collector Info Response
+### Properties
++ `header` (errorsObj)
++ `data`  (array[datacollector1,datacollector2], required)
+
+## datacollector1 (object) - Collector1 Response
+### Properties
++ `collector_id`: `Bangun401`(string,nullable)
++ `cg_id`: `301`(string,nullable)
++ `sector_id`: `Res3010001`(string,nullable)
++ `branch_id`: `Sec4010001`(string,nullable)
++ `sub_cg_id`: `SCG3010001`(string,nullable)
++ `function_id`: `REMTR31-90`(string,nullable)
++ `usr_upd`: `deddy401`(string,nullable)
+
+## datacollector2 (object) - Collector2 Response
+### Properties
++ `collector_id`: `Bangun401`(string,nullable)
++ `cg_id`: `301`(string,nullable)
++ `resort_id`: `Resort MEDAN`(string,nullable)
++ `sector_id`: `Sec4010001`(string,nullable)
++ `branch_id`: `401`(string,nullable)
++ `sub_cg_id`: `SCG3010001`(string,nullable)
++ `function_id`: `REMTR31-90`(string,nullable)
++ True(boolean)

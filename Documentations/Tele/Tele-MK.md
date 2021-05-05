@@ -1,0 +1,81 @@
+* [Change Log](#change-log)
+  * [Workflow](#workflow)
+    + [Workflow Business Process](#workflow-business-process)
+    + [Workflow System](#workflow-system)
+      + [Flow Process](#flow-process)
+      + [Sequence Diagram](#sequence-diagram)
+    + [Workflow RabbitMQ](#workflow-rabbitmq)
+  * [Database](#database)
+    + [List Table Setting](#list-table-setting)
+    + [Store Procedure](#store-procedure)
+  * [API](#api)
+  * [Scheduler](#scheduler)
+  * [Others Information](#others-information)
+    + [List Dependency Project](#list-dependency-project)
+    + [List Network](#list-dependency-project)
+    + [FAQ](#faq)
+
+
+# Change log
+|No CR   | Title CR | Tanggal Perubahan|Summary   | Link Board 
+|---|---|---|---|---|
+|201805CR023|Assignment Tele MK Ke Plan Activity|27 Juli 2018|Initial Document|-|
+
+# Workflow
+## Workflow Business Process
+
+![wf_Tele_MK](uploads/44de2d161fc004c02abfa94bcd3a667c/wf_Tele_MK.png)
+
+[<b>EDITABLE</b>](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=wf_Tele_MK.drawio#R5Vxbd9o4EP41eQzHli%2BYx5CQdrtJm5M03WZf9ggQ4MZYHFsk0F%2B%2FEtjGlmQsiLCdJm0CGsuyPfPNaG5wZl3OV58iuJjd4jEKzoAxXp1ZV2eA%2FrgefWGU9ZZiA2dLmEb%2BeEsyd4QH%2FzdKiEZCXfpjFBcmEowD4i%2BKxBEOQzQiBRqMIvxanDbBQfGqCzhFAuFhBAOR%2Bo8%2FJrOEahvG7sBn5E9nyaU9Jzkwh%2BnkhBDP4Bi%2F5kjW4My6jDAm23fz1SUKGPNSvmzPuy45mt1YhEKicsJysPx3%2FW14fYl6k3vcB8PZMzg3re0yLzBYJk%2Bc3C1ZpyxAY8qRZIgjMsNTHMJgsKP2I7wMx4hdx6Cj3ZwbjBeUaFLiL0TIOhEvXBJMSTMyD5Kj4rMkjxfjZTRCex4guX8Coyki%2Bx40eS72MLkrJKz6hPAckWhNJ0QogMR%2FKYofJiiaZvN2jKZvEl4fwHeR7ZdwvoD%2BNKTU74hyFRi3f9M%2F9%2Bg5WhL6xhTk8jrzCXpYwA1%2FXqn6FXkakwg%2FZ6AF%2B7j8giKCVnvZssqAvz0lUWfTS8avOeVIdWOW04v0PO2cdJwmAEs5GK1%2FJudvBk9s0HHS4dUqf%2FBqnYyOB7qjCnS7VUB3Dga6aIDaAHTQbRzo7scAuqsKdKdVQHdVgX4L%2FZDQ31bC3HKahnlPwSEJxxfMtaOjUQDj2B%2FpwSxa%2BeTnbiYdPeWO7E5ig0qcV%2BLXksK3qCDnX%2BaP3%2B9uJ%2FNu9%2FUXGTw558P77YmiRHMScyQCS2nK2pBc4Q5TuOYAY3J2sccBYXv7yVl5d5RfyOEWAtxCWwYKC1HJw3Vu2oJNiMtv%2BJy%2FYaPgJtM32xV3iM14qgRiqYjEXe8JxVLzfQOHNGIqwBcGzGhQbFNIoYgSmDr7NCS5SA7M%2FfF4a91R7P%2BGw816DIwJL%2BjiTv%2FMucrgKdiDLF5KTj7LuJ9Hcrl%2BltoTo5M6quvC5Y5FXToFTyYxIpzgDhWVfBsxmjc4Zt7cZMZHt8GR75cfx%2BD05IagyuDosgkSoP0xRsE05BBJbbDRsbpur%2FWmAAgSKgvF6SBeBmxwCdnCLXDlrNaF5qYnRXdtEUvHsO2iQbZ7VRaZje5Q5FMOMDXTb6Yr4580gK8OgFypQX9DAHSUg2VbnF31elodrL1MqlJV0E5V5VnWeHLBFD1WeczaRm62Loa1PIGbTVjCN9gg1SSM1dVtg94GYzELw%2BHV2FCN%2FjJes0sB4yumfy7C%2BJWae3DNJg3h6FkQVzTD8%2BGS3m%2F%2FIIgzysQPgksc4GizkjWZTMBolM1Mj4Q4RHr0weGtiy3RB1eiDybvEeuTS1dBISqCrFLO6Nso64lobD61zLNdNaKxuYgmS6noj2ikfAViRHOwVGv2rZSrKC2DDJ8sM4%2BEjNN1O67X9Xqe4fXMLuDckG7H6BqGa7k9G7jdtOJQF5xEH2RdEiCfOoSoFZS2KiiB9tKeHCQejzZFA6ULCJbViNB3cWOWt8vy%2F8eGjFpKCRoRpN1dK0GQWZKLqEDQobGnZ3DXcbkeGD4HCPgkSfGE0wSrlhishlgK8VoSf5XZvFT%2FlDOEe8oBpp02aKTG5G0b4umzgEClJeoYr2av8tdfZ1eO8WzVQns9vpDb5cMb0OlZx7lDXX6t09UE5FgTEwUllqG1qQKgmq7Uv%2Fe8LUcjBi8NeZt18L6nyPtdwcYtKEYW67XYbou77CZ3eYNeNj3JYgPlkTkd0EBOxzT4MqglSeqcKskprWc2mNIUSthHKY9k%2F5MXbps0U0DMaD7QOyYC80WM5gE8gws2b76asjb9ziTAr6MZXaYTs8X%2BAyU6wMPcYf8EmNMj7uaHnYFDkqNvf%2FTowLkFOB2QlE3sE6nA3i0tJ5xBOP6AojEBLxqJeapVNPZ7L8GkW3a1e94uv8ppOnljgUL6xuwYlW1YsgxODZJrmUec3ndOZb4RPKdXpm6xMYfx8pm%2BPrOi8PdNAoC9zhfLKWR14f7jZ3rV%2FuODIP4masI9rjRimxJ3qVaDZJkCd68DON04ptYFfXlYxwTNBe7RByYyhnE%2BZn47SEjqmSOZhIoqqWOP4F3YbDuvcmH5zmB9m0RrYsD60z%2B2avpHOXZMQ0VTT57H43IztmIOuc6Y0%2Bp9DLCkbR7VzshpetIqE3cCOE6cuLNEz1%2FeaPIXs70oZvQffuyz1z57%2Fov7gQCd99Rj4nK2XLXZ9HQ9JnbVBptraPtT91iPd3sMp%2BktVizqO6uN%2Fo%2BYmljX7P87VoQupwhA4mh6Eobz9kpf%2FKXSlNPmwFfZMbFVHZPT9j%2FztW7XrKGk7ABByq0uKWeo1FBStr00udPeYoQtpm1PU4xoxOZxzpfVa9jm2aI3RobBJjkRTmHYv%2Bg%2FfpZlJtLc62gd%2BNTcRdXMH27t4s0wI8DR83RjLb8tCV0FSaUkKRmNIfImopRYwnbkoeFEUx7EK3ZfOLI8iKxYf7qvMbCb2I6ykCkbKH5CU29q0H6nqUFbTA0O5tBn533FxJ%2FQzYP4mKUBKeOBGzBvehjRd1P27q5%2F%2FfBDkPrBZk6HOnD%2BsSOxXCY4kTpIi4ti0bo5b%2B3Qsmp5tVShqlryoWLteN53kzmuf0IhiiBhAeIVJFAeJx6ZyZY4PQJny6uefMtirR8Wk3JP3G2%2FNti0pAW1kq8Rk85zm0St2Jh4j6Z%2BzBJM46sNdnnLa1JZ6Yuvj2x8eRv8PQX0n6qQI5VC0x9qLlY3q%2FwXaR962pa6rw9di1qphvKNqpXo25SYszZ%2FLUM5VPc1%2BQHHLcYHbfq6ln2IygnrC7223PoBM6vwHW%2F8OJOmbhF1GD%2FugziWLaZzNQXadLj7KtKtsHZf6GoN%2Fgc%3D)
+
+## Workflow System
+### Flow Process
+Attach File jpg and draw.io
+
+### Sequence Diagram
+![Sequence_Tele_MK](uploads/eae153930a224bf7bb9c57512f422aa9/Sequence_Tele_MK.png)
+
+[<b>EDITABLE</b>](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Sequence_Tele_MK.drawio#R7V3dc6M2EP9rPHN9uAwf5sOP%2FkjaTO9m0vju2j51ZFuxaTC4gOOkf30lkDBocUIwsmmse7jAAgve%2Fe1qtbuCnjleP%2F8coc3qa7jAfs%2FQFs89c9IzDNd2yf%2BU8JIR%2Bq6REZaRt8hI%2Bp4w9f7FjKgx6tZb4Lh0YhKGfuJtysR5GAR4npRoKIrCXfm0h9Av33WDlhgQpnPkQ%2Brv3iJZMWpf0%2FYHfsHecsVu7VrswBrxkxkhXqFFuCuQzOueOY7CMMm21s9j7FPZcblk190cOJo%2FWISDpM4F09nuN%2BvH75H9z%2FX6r8WLf%2F%2F38%2BSzxdTzhPwt%2B8U9c%2FgVB9ueYfuE72gWka0l3fqG1pttsEQBOX%2BCEkT%2BjIaj77%2BMvk%2FZL0xeuNjIj93Qze3a%2F%2BI9YN8LyN5ogyNvjRMckSM%2BI9%2FtaaPdykvwdIPm9NIdwROhrZK1T%2FZ0skl0nCBySZTv%2Bz7axN4svatGKBGeb6PYe8L3OM6gRKnhNqF3GucQoUQoPibRJxwl%2BLlAYuL8GYfkOaMXcgo7athMtQzbDtvdFYDCcbIqYES3%2BJmIoXOZ894rkGwwHb5HnwOoT1E3BYluQi9I0mewRj1rIqgojJJVuAwD5BeVBAX3OrJqi7NvlaSZi64kzgpp9nVZ0uT6LVsHwVESEegRaVwk7Ptu52Bv61BR54F9DpmmsB%2FURb0hTZhGFeqpx5%2BhGF8m5h2te5g3O4N5473i7KCr7wNpPvreI6FMMYrmq08%2FvSZc%2Bss9EjQOfW8ZENosTJJwTQ7gYDGkUSil%2BeH8MSWR5%2F2DQTPd%2BfMtnCYoWuJXNcBOxItSNAvlH2EfJcRoynFyhTDZpXcUNXu9mXrZDHRb0EccbqM5ZlcJKskf4wgtWUBLEU62UXCscsINJodGCxSv8IJdRw6z%2BYhL9569JNXalcH2UrVdaZbO9ifPXKl056WwU7Cp1xWdia%2BGot9EBA8ET40Iw7TLLLInlYcIGyBiekeGq2xq5gXLfNZycK7SJTs2T6M1yxTsWBylZNux0wE71kt2rBtOe3YsXX%2FG4EoYQl3nyra0%2FJ%2FA8oAVAsZO334PW9kwgdkJNih%2F3%2FghWpx1UD65Z%2B3Xs9EKsFgioyut8I8HY6fy2DBFwT12vMn0Cnz2118%2FsKJFZ2xYDRXtCGE1YCRZsw5MlyivfgwQxFH5HV5cGB4AK8me24EJmQ8VqJ%2Fc%2BbsNoWDxrMAhRrKBAJNJbAj%2F4eEd%2BXOPN2GUXNRIbopZjKYjOWFUHMkd87TuHiag%2BEB%2BG8REZZlqydaTN8e%2FbfEWJg8%2FjpJF522aLY3igJFstcJMmBrFjwFCzSisxigOWMl23l1It%2F2PoQAcf9OAzjIAFE4d0ME8GxvHh3FMFP2xB3CjrMe8%2B%2BPdA7hpiYzOOYDDLNztDdmf3v3oGUTfFL5E6mOjN9Rup8Pxt9sf10DLCX6mzSGIaXZOdJPWjh7CIJmy06ogsPYWC3pwFG%2FQ3AuWX%2FADVaq5p9yzwk9KSqLwEY9DP6RGHYRpjTEKE1qUzEuC5RLXiOhorBGzschjjsm%2Bvt%2FP6l8kOBmHAWGNvBRQGMXJDsdJOyVDXQCNWVHZ5cF4schl2IfheVSJy4HZtPEKz6kN0%2BLuZVmwbV5Zhw2vtj3338VWtj1XNf9kXVwL74m3cbEY3UZrWnMPZjH9kwJhNLydVJRLymdyjsRIgxJa7H%2B2tJWNluqpkdJpQLScoU9EQtQSyf%2BVWz%2FRTcpWox7j8wNae%2F5Ldvk6DMI4bREonZKV%2B%2BkJ2uY5PzRD88dlFG6DxefyE3wy%2Bm5%2BO6M%2F2G9b9Ob8sbl4esRJC92MFtEBpaa9evke14mVaoVQJnSbMk%2Fn3BbR7lvn6vm53CYasTH2bDLV50eIrsn2MD10eE7GL850mV%2BcWj%2Fdo48pegBKZz6AHsy9QEpP%2FUBGTj0BJWp7wp8Fwv7uqQuoI5r8UC6VvZ%2BwCp6iihexxJy8LFxVYscM1KJmnp9tunuVaC8FuqlVsy%2F5kCpdVt7GGliHblNK2h%2F4TSUPA2%2Ba7pbkVT7A4FUklkHPGYjWkfkE4rUyt8BNSbkK5SqUq1CuoraroFbbo938WaC%2FtznuH5hLKP4pWab2gOZlJ1NwDdCA33BQVU5EZPJq6PTabyXk7OcCciFa%2B8AxuZgo6%2FP56LEZU8BIctzNZ3EqTdYOECwxvdI8YwpYSU6TuV2oe%2F6PoSBmTC2xy715xhSwkg0Fozq7VtHLonJoh1ZYiUME7zc%2BVw7NhTXPVKmjYTq7mGRhiVJvM%2FXmJno29cLa5%2BWkSEXX2xek3LRLgTA6Y5HDhTVMlRRVmQ6V6VCZDpUUVa5CuQrlKrruKlRS9HKTomD9eNOkKGAkO%2B6GDWM8%2FaGmye%2BcJgvNK%2FbZsyAVjWPp6EhoxbcEcZtvcd7Mkpy6sLijTyarp1uFzRdXd2ddvuA1bKfp3F0vew3bNs7Y0OTCjrXUhxS6Ex9Rgpdh5GVORQc4U06lZu7NPnd7ovvautDMvVz2ulCnadexGAoARpLNmCOrthmr2KBxbOBWvErnpGY8gBXQN834Ixux0CHsNl37JxoxYCTbiA2gV1XZPmZixwXaQpODyEpyZXsAi6AKCscM7E2bHCAUACvZUFCLRdsdHsSXvNSGgiVCAbCSDQW1WLTV%2Brutu82gAFufACvZUIC5PwWFI6DgNPUKEAqAlWwoqDe9tQoFV3zjZnMoAFayoXAgmzcapkJWU%2F6GmbtBxcuITzvlh5m7i%2B2aGzR9eZvYNUcYnbFrLn8js2qbU70wE9ULo3phwE3P0wujXIVyFcpVKFeh2uZU29wrKfUBrzkfW2YDjKQH3moFabufNtBMgyc%2Bjq%2BvVHGTnDbRNUMhotWP1mjt5dAgL%2BloOLACNe2rVf1vjRtndF3rnzeNlj%2FA6dtqu2Ob%2BhHvxhZtE%2FCSPnbDEqhqYSyrpK1vW0BO0pWripotY8FtMzCr4CZ9KFa1zXadv6G5TRFREZpVcJOOCLVg4YQBG3co5wvYYOFTNbZLqnITbZ9b3dxdXXJ8bjj1XGqd%2BBzwkh3C6TC3poraqlKlKlWqUqWK2spVKFehXEXXXYUqal9uUVs39bo5rrfzpxW8pIffhsqXtYuHxqvFYP4U8JKdK9PVKtJ2p%2BZmi2VtwEs6GmDts%2Fyd4DsftfiRwe5orV9zxW6dhArgJd2jw4LnPV54EZ4n6dQgG7Bn0X6wvhnekmH%2F5iuKHnHiBUuy7XtxQvQwRwF6xNHf6ArFNIw4t6KZmEmoaPA8L5PzZ%2B6HW8fCEYtHABbe%2FdlZfmL48BBjSXhRNdR2EWPVbHGo4%2FMBL%2Bk%2BH9ZPr79MrwEWVI3kgG%2FSBTic%2FfMIug4LoOT3L7zEC6GNxyu0oZvbtX8ToTWV927lJXi6yaaoOzIzJrSCK2hBZlZZZKZbITKrQma6Jg6uLUqtoo74gd6nKP%2Fjrk5Jp3bT5m%2Fx88yAkex4ikNMecSmHlF4n0r%2BIsyzecT8NyiVNlSp4LE70KhrwERWOsp1aJhzhcjANKHM9AqhDSxHmtRgwmferdhAjKcsvvSiIDWnKjgwXVea1GBipGtSE98ka8GQyqnCWt7iI0FqMDHRNakJbm1Q0d5kOxVS67vypAan512TmiMMBlpF%2FG6bVWATY7kaYuuxkl0hyNsX68zr%2FwA%3D)
+
+## Workflow RabbitMQ
+Attach File jpg and draw.io
+
+
+# Database
+## List Table Setting
+|Table Name|Function Desc|
+|-----|---|
+|aisdb.dbo.TblAlertMasterPIC where ModulID = TELEMK|untuk settingan email|
+
+## Store Procedure
+|SP Name|Function Desc|
+|-----|---|
+|telemk_AutomaticAssignToPlanActivity|untuk automatic assign ke tampungan tabel BUH/BUS|
+
+
+# API
+|Modul|Method|Endpoint Swagger|API Blueprint|Desc|
+|-----|-|-|-|----------|
+||||||
+
+# Scheduler
+|Type   |Time   |Description|Content|
+|------|-----|----|----|
+|Generate Data|Jalan setiap hari pukul 5 pagi|-|telemk_AutomaticAssignToPlanActivity|
+
+# Others Information
+## List Dependency Project
+|Project|Description|Content|Link Document|
+|---|---|---|---|
+|||||
+
+
+## List Network
+|Port|Description|Content|
+|---|---|---|
+||||
+
+## FAQ
+|Issue/Pertanyaan|Jawaban|
+|---|---|
+|List ASPX dan Menu|AIS-RACE-Marketing-Menu Tampungan BA BUH dan BUS<br>MenuTampunganDataBABUHBUS.aspx<br>MenuTampunganDataBABUHBUS.aspx.cs|

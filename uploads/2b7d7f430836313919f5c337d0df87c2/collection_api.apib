@@ -1,0 +1,178 @@
+FORMAT: 1A
+HOST: https://polls.apiblueprint.org/  
+
+# collection_api
+# Guide Api Ary
+
+<table>
+    <tr>
+        <th>Date </th>
+        <th>Version </th>
+        <th>Created By </th>
+        <th>Changes </th>
+    </tr>
+    <tr>
+        <td>Nov 19 2020</td>
+        <td>1.0.0 </td>
+        <td>Kristina Tambunan</td>
+        <td>API Mockup  Get CollectorGroup by Collector_id </td>
+    </tr>
+</table>
+
+
+## Get CollectorGroup by Collector_id [/collection_api/api/v1/collector/list_in_group?collector_id=401]
+
+### GetCollectorGroupbyCollector_id  [GET]
+
++ Response 200 (application/json)
+
+        OK
+        
+    + Attributes(ResponseCollectorGroup)
+
++ Response 400 (text/plain)
+
+    + Attributes (object)       
+        + errors (array[Error400], fixed-type, required)
+        
++ Response 404 (text/plain)
+
+    + Attributes (object)       
+        + errors (array[Error404], fixed-type, required)
+
++ Response 405 (text/plain)
+
+    + Attributes (object)       
+        + errors (array[Error405], fixed-type, required)
+
++ Response 500 (text/plain)
+
+    + Attributes (object)       
+        + errors (array[Error500], fixed-type, required)
+
++ Response 501 (text/plain)
+
+    + Attributes (object)       
+        + errors (array[Error501], fixed-type, required)
+
++ Response 503 (text/plain)
++ Attributes (object)       
+        + errors (array[Error503], fixed-type, required)   
+
+#Data Structure
+## ResponseCollectorGroup (object)- CollectorGroup 
+### Properties
++ `header`: (errorsObj)
++ `data` : (array[datacollection1,datacollection2,datacollection3], required)
+
+
+## datacollection1 (object) - Collection1 Response
+### Properties
++ `collector_id_header`: `Bangun401`(string,nullable)
++ `cg_id`: `301`(string,nullable)
++ `cg_name` : `CG MEDAN`(string,nullable)
++ `branch_id` : `401` (string, required)
++ `branch_full_name` : `MEDAN`(string,nullable)
++ `nik` : `071680`(string,nullable)
++ `collector_id` : `bangun401`(string,nullable)
++ `collector_name` : `bangun siregar`(string,nullable)
++ `function_id` : `REMTR31-90`(string,nullable)
++ `function_description` : `Remedial Executives Motorcycle Product Bucket 31-90`(string,nullable)
++ `is_exist`:`false`(boolean,nullable)
++ `last_update` : `28 Nov 19`(string,nullable)
+
+## datacollection2 (object) - Collection2 Response
+### Properties
++ `collector_id_header`: `bangun401`(string,nullable)
++ `cg_id`: `301`(string,nullable)
++ `cg_name` : `CG MEDAN`(string,nullable)
++ `branch_id` : `401` (string, required)
++ `branch_full_name` : `MEDAN`(string,nullable)
++ `nik` : `066530`(string,nullable)
++ `collector_id` : `eko401`(string,nullable)
++ `collector_name` : `Eko Yohanes Parhusip`(string,nullable)
++ `function_id` : `REMBL31-90`(string,nullable)
++ `function_description` : `Remedial Executives Car Product Bucket 31-90`(string,nullable)
++ `is_exist`:`false`(boolean,nullable)
++ `last_update` : `28 Nov 19`(string,nullable)
+
+## datacollection3 (object) - Collection3 Response
++ `collector_id_header`: `bangun401`(string,nullable)
++ `cg_id`: `301`(string,nullable)
++ `cg_name`: `CG MEDAN`(string,nullable)
++ `branch_id`: `401`(string,nullable)
++ `branch_full_name`: `MEDAN`(string,nullable)
++ `nik`: `066530`(string,nullable)
++ `collector_id`: `eko401`(string,nullable)
++ `collector_name`: `Eko Yohanes Parhusip`(string,nullable)
++ `function_id`: `REMBL31-90`(string,nullable)
++ `function_description`: `Remedial Executives Car Product Bucket 31-90(string,nullable)`
++ `is_exist`: `false`(boolean,nullable)
++ `last_update`: `28 Nov 19`(string,nullable)
+
+## errorsObj (object) - Collector Group Response
+### Properties
++ `error` (array[], required)
+
+## errorCollector_Id (object) - Collector Group Response
+### Properties
++ `message` : `No data available in table`(string, required)
++ `cause` : `No data`(string, required)
++ `code` : `400`(string, required)
+
+## ResponseFailed (object) - Collector Group
+### Properties
++ `header`: (errorCollector_Id)
++ `data` : (string, nullable)
+
+## Error400 (object)
+### Properties
++ `code`: 400
++ `message` : `No data available in table` (string, required)
++ `severity` : `ERROR` (string, required)
+
+## Error401 (object)
+### Properties
++ "code": 401
++ "message" : " " (string, required)
++ "severity" : "ERROR" (string, required)
+
+## Error404 (object)
+### Properties
++ "code": 404
++ "message" : "Record not found" (string, required)
++ "severity" : "ERROR" (string, required)
+
+## Error405 (object)
+### Properties
++ "code": 405
++ "message" : "Validation exception" (string, required)
++ "severity" : "ERROR" (string, required)
+
+## Error426 (object)
+### Properties
++ "code": 426
++ "message" : "Upgrade Required" (string, required)
++ "severity" : "ERROR" (string, required)
+
+## Error500 (object)
+### Properties
++ "code": 500
++ "message" : "Internal Server Error" (string, required)
++ "severity" : "ERROR" (string, required)
+
+## Error501 (object)
+### Properties
++ "code": 501
++ "message" : "Not Implemented" (string, required)
++ "severity" : "ERROR" (string, required)
+
+## Error503 (object)
+### Properties
++ "code": 503
++ "message" : "Internal Connection Error" (string, required)
++ "severity" : "ERROR" (string, required)
+## Collector_id [//collection_api/api/v1/collector/list_in_group?collector_id=401]
+
+
+
